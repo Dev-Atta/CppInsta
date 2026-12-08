@@ -1,13 +1,5 @@
 # FASTgram
 
-<div align="center">
-
-**A campus-focused social platform built with C++17 and raylib**
-
-[Features](#features) • [Screenshots](#screenshots) • [Getting Started](#getting-started) • [Controls](#controls) • [Architecture](#architecture) • [Team](#team)
-
-</div>
-
 FASTgram is a desktop social networking application developed as an Object-Oriented Programming semester project at FAST-NUCES Islamabad. It provides a familiar social feed experience while covering campus-specific needs such as notices, lost-and-found posts, study groups, faculty and society accounts, and a built-in chat assistant.
 
 The application uses raylib for the window and graphics, custom UI widgets for the interface, and local binary/text files for persistence. No database server or external account system is required.
@@ -50,17 +42,6 @@ The application uses raylib for the window and graphics, custom UI widgets for t
   - Automatic save/load using files in `data/`
   - Recovery from damaged data files
 
-## Screenshots
-
-The project currently does not include committed application screenshots. The main interface contains:
-
-- Login and account registration
-- Home feed and explore grid
-- Post creation
-- Profiles and notifications
-- Chats and campus groups
-
-You can add screenshots to this section after running the application.
 
 ## Getting Started
 
